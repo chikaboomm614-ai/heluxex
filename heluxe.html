@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Heluxe</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:
+    "SF Pro Display",
+    "SF Pro Text",
+    -apple-system,
+    BlinkMacSystemFont,
+    sans-serif;
+    background:#fff;
+    color:#1d1d1f;
+    overflow-x:hidden;
+}
+
+/* NAVBAR */
+
+nav{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:52px;
+    background:rgba(255,255,255,.8);
+    backdrop-filter:blur(20px);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    z-index:1000;
+}
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:40px;
+}
+
+nav a{
+    text-decoration:none;
+    color:#1d1d1f;
+    font-size:14px;
+    transition:.3s;
+}
+
+nav a:hover{
+    opacity:.6;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    background:linear-gradient(to bottom,#f5f5f7,#ffffff);
+}
+
+.hero h1{
+    font-size:100px;
+    font-weight:700;
+    letter-spacing:-4px;
+}
+
+.hero p{
+    font-size:32px;
+    color:#6e6e73;
+    margin-top:10px;
+}
+
+.btn{
+    margin-top:25px;
+    padding:14px 32px;
+    border:none;
+    border-radius:30px;
+    background:#0071e3;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* PRODUCT SECTION */
+
+.product{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.product h2{
+    font-size:72px;
+    font-weight:700;
+}
+
+.product p{
+    margin-top:10px;
+    font-size:28px;
+    color:#6e6e73;
+    max-width:700px;
+}
+
+.product img{
+    width:500px;
+    max-width:90%;
+    margin-top:40px;
+    transition:.4s ease;
+}
+
+.product img:hover{
+    transform:scale(1.03);
+}
+
+/* DARK SECTION */
+
+.dark{
+    background:#000;
+    color:white;
+}
+
+.dark p{
+    color:#d2d2d7;
+}
+
+/* FOOTER */
+
+footer{
+    text-align:center;
+    padding:40px;
+    color:#86868b;
+    font-size:14px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+.hero h1{
+    font-size:60px;
+}
+
+.hero p{
+    font-size:22px;
+}
+
+.product h2{
+    font-size:48px;
+}
+
+.product p{
+    font-size:20px;
+}
+
+.product img{
+    width:320px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <ul>
+        <li><a href="#air">Heluxe Air</a></li>
+        <li><a href="#watch">HWatcc</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+
+<section class="hero">
+
+    <h1>Heluxe</h1>
+
+    <p>Think Beyond.</p>
+
+    <button class="btn"
+    onclick="document.getElementById('air').scrollIntoView()">
+        Pelajari Selengkapnya
+    </button>
+
+</section>
+
+<!-- HELUXE AIR -->
+
+<section class="product" id="air">
+
+    <h2>Heluxe Air</h2>
+
+    <p>
+        Sangat tipis. Sangat cepat.
+        Dirancang untuk pengalaman premium tanpa batas.
+    </p>
+
+    <img src="h.png" alt="Heluxe Air">
+
+</section>
+
+<!-- HWATCC -->
+
+<section class="product dark" id="watch">
+
+    <h2>HWatcc</h2>
+
+    <p>
+        Teknologi pintar yang selalu bersama Anda.
+        Elegan, modern, dan siap menemani aktivitas sehari-hari.
+    </p>
+
+    <img src="hi.png" alt="HWatcc">
+
+</section>
+
+<footer>
+    © 2026 Heluxe Inc. All rights reserved.
+</footer>
+
+</body>
+</html>
